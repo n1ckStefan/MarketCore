@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\nikola\\desktop\\marketcoregit\\marketcorefinal\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\marketcorefinal\\permoduleinline.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\nikola\\desktop\\marketcoregit\\marketcorefinal\\intermediate\\build\\win64\\x64\\marketcorefinaleditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\nikola\\desktop\\marketcoregit\\marketcorefinal\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\marketcorefinal\\definitions.marketcorefinal.h",
+            "c:\\program files (x86)\\epic games\\ue_5.5\\engine\\source\\runtime\\core\\public\\hal\\permoduleinline.inl"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\MarketCoreFinal.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\MarketCoreFinal.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\MarketCoreFinalEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\MarketCoreFinal">
+      <UniqueIdentifier>{F5F7BCCF-2655-33BE-8F14-E89B9DB0A9EE}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\MarketCoreFinal\MarketCoreFinal.Build.cs">
+      <Filter>Source\MarketCoreFinal</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\MarketCoreFinal\MarketCoreFinal.cpp">
+      <Filter>Source\MarketCoreFinal</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MarketCoreFinal\MarketCoreFinal.h">
+      <Filter>Source\MarketCoreFinal</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MarketCoreFinal\MatchingEngine.cpp">
+      <Filter>Source\MarketCoreFinal</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MarketCoreFinal\MatchingEngine.h">
+      <Filter>Source\MarketCoreFinal</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MarketCoreFinal\SharedVariables.cpp">
+      <Filter>Source\MarketCoreFinal</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MarketCoreFinal\SharedVariables.h">
+      <Filter>Source\MarketCoreFinal</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MarketCoreFinal\SimulationManager.cpp">
+      <Filter>Source\MarketCoreFinal</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MarketCoreFinal\SimulationManager.h">
+      <Filter>Source\MarketCoreFinal</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,13 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\nikola\\desktop\\marketcoregit\\marketcorefinal\\intermediate\\build\\win64\\unrealeditor\\inc\\marketcorefinal\\uht\\marketcorefinal.init.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\nikola\\desktop\\marketcoregit\\marketcorefinal\\intermediate\\build\\win64\\x64\\marketcorefinaleditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\nikola\\desktop\\marketcoregit\\marketcorefinal\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\marketcorefinal\\definitions.marketcorefinal.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

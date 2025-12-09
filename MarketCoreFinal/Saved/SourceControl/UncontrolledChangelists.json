@@ -1,0 +1,16 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/Nikola/Desktop/MarketCoreFinal/Content/MarketCore.umap",
+				"C:/Users/Nikola/Desktop/MarketCoreGit/MarketCoreFinal/Content/MarketCore.umap",
+				"C:/Users/Nikola/Desktop/MarketCoreGit/MarketCoreFinal/Content/WB_BuySellScreen.uasset",
+				"C:/Users/Nikola/Desktop/MarketCoreGit/MarketCoreFinal/Content/BP_SimulationManager.uasset",
+				"C:/Users/Nikola/Desktop/YR3 Stuff/Major Solo/MarketCoreFinal/Content/MarketCore.umap"
+			]
+		}
+	]
+}

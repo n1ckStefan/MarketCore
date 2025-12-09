@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "MarketCoreFinal",
+			"Path": "..\\Source\\MarketCoreFinal.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "MarketCoreFinalEditor",
+			"Path": "..\\Source\\MarketCoreFinalEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}
